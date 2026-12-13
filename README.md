@@ -50,7 +50,6 @@ An AI travel planner for India where **four AI agents work in parallel**: an Orc
 
 ## 📌 Experience
 
-- **Founder**, GOUENJI *(Feb 2025 – present)*: lead the venture end to end, and manage remote operations from planning to execution.
 - **Operations Expert**, TP *(Nov 2025 – Jun 2026)*: resolved lost-package claims through structured, process-driven investigation.
 - **Committee Head**, Controlz Cultural Fest *(2024)*: led 19 committees of more than 350 students.
 - **Coding Tutor**, Modi Training Institute *(Jul – Nov 2023)*: taught HTML5 and CSS fundamentals.
